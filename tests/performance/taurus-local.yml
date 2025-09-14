@@ -1,0 +1,26 @@
+# Local Taurus run (no BlazeMeter cloud)
+# Run: bzt tests/performance/taurus-local.yml -o scenarios.basic.properties.BASE_URL=http://127.0.0.1:8000
+execution:
+  - executor: jmeter
+    scenario: basic
+    concurrency: 50
+    ramp-up: 30s
+    hold-for: 2m
+    throughput: 200
+
+scenarios:
+  basic:
+    script: tests/performance/basic_test.jmx
+    properties:
+      BASE_URL: http://127.0.0.1:8000
+      users: 50
+      ramp: 30
+      loops: 1
+
+reporting:
+  - module: console
+  - module: passfail
+    criteria:
+      - p95>1200ms for 30s, stop as failed
+      - fail>1% for 20s, stop as failed
+      - avg-rt>800ms for 30s, stop as failed

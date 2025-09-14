@@ -1,0 +1,35 @@
+---
+execution:
+- concurrency:
+    cloud: 500
+    local: 10
+  executor: jmeter
+  hold-for:
+    cloud: 5m
+    local: 20s
+  ramp-up:
+    cloud: 3m
+    local: 10s
+  scenario: basic
+modules:
+  blazemeter:
+    token: '********'
+provisioning: cloud
+reporting:
+- module: blazemeter
+  project: Learning
+  report-name: Starter JMeter CI Run
+- criteria:
+  - p95>1200ms for 30s, stop as failed
+  - fail>1% for 20s, stop as failed
+  - avg-rt>800ms for 30s, stop as failed
+  module: passfail
+scenarios:
+  basic:
+    properties:
+      BASE_URL: http://your-public-host-or-lb:8000
+      loops: 1
+      ramp: 60
+      users: 200
+    script: tests/performance/basic_test.jmx
+

@@ -1,0 +1,85 @@
+[2025-09-14 16:17:50,981 INFO root] Taurus CLI Tool v1.16.45
+[2025-09-14 16:17:50,982 DEBUG root] Build: 14716 Mon Jul 21 08:12:02 UTC 2025
+[2025-09-14 16:17:50,982 DEBUG root] Extended git info:  dd2fd887 Revert release flag
+[2025-09-14 16:17:50,982 DEBUG root] Command-line options: {'log': 'C:\\Users\\abhil\\AppData\\Local\\Temp\\bzt_pwoerc9t.log', 'option': None, 'quiet': None, 'verbose': None, 'no_system_configs': None, 'aliases': []}
+[2025-09-14 16:17:50,982 DEBUG root] Python: CPython 3.12.6
+[2025-09-14 16:17:50,982 DEBUG root] OS: uname_result(system='Windows', node='KnowlEdge', release='11', version='10.0.26100', machine='AMD64')
+[2025-09-14 16:17:50,982 DEBUG root] Path to interpreter: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Scripts\python.exe
+[2025-09-14 16:17:50,982 DEBUG root] Path to packages: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Scripts\\bzt.exe', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312\\DLLs', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312\\Lib', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\setuptools\\_vendor']
+[2025-09-14 16:17:50,982 DEBUG root] Default python: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Scripts\python.EXE
+[2025-09-14 16:17:50,984 DEBUG root] Default python3: C:\Users\abhil\AppData\Local\Microsoft\WindowsApps\python3.EXE
+[2025-09-14 16:17:50,984 DEBUG root] Using personal config: C:\Users\abhil\.bzt-rc
+[2025-09-14 16:17:50,984 INFO root] Starting with configs: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:17:50,985 INFO Engine] Configuring...
+[2025-09-14 16:17:51,008 DEBUG Engine] Base configs list: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2025-09-14 16:17:51,008 DEBUG Engine.Configuration] Configs: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2025-09-14 16:17:51,008 DEBUG Engine.Configuration] Reading C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\resources/10-base-config.yml as YAML
+[2025-09-14 16:17:51,017 DEBUG Engine] User configs list: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:17:51,017 DEBUG Engine.Configuration] Configs: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:17:51,019 DEBUG Engine.Configuration] Reading C:\Users\abhil\.bzt-rc as YAML
+[2025-09-14 16:17:51,021 DEBUG Engine.Configuration] Reading tests/performance/taurus-cloud.yml as YAML
+[2025-09-14 16:17:51,022 DEBUG Engine.Configuration] Configs: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:17:51,023 DEBUG Engine.Configuration] Reading C:\Users\abhil\.bzt-rc as YAML
+[2025-09-14 16:17:51,024 DEBUG Engine.Configuration] Reading tests/performance/taurus-cloud.yml as YAML
+[2025-09-14 16:17:51,026 INFO HTTPClient] Proxy settings not set
+[2025-09-14 16:17:51,027 DEBUG Engine] Requesting updates info: https://gettaurus.org/updates/?version=1.16.45&installID=windows-200b741a6a74
+[2025-09-14 16:17:51,027 INFO Engine] Artifacts dir: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949
+[2025-09-14 16:17:51,027 DEBUG HTTPClient] Making HTTP request GET https://gettaurus.org/updates/?version=1.16.45&installID=windows-200b741a6a74
+[2025-09-14 16:17:51,029 DEBUG urllib3.connectionpool] Starting new HTTPS connection (1): gettaurus.org:443
+[2025-09-14 16:17:51,029 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\effective
+[2025-09-14 16:17:51,030 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\effective.yml
+[2025-09-14 16:17:51,036 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\effective.json
+[2025-09-14 16:17:51,037 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\merged.yml
+[2025-09-14 16:17:51,038 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\merged.yml
+[2025-09-14 16:17:51,039 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\merged.json
+[2025-09-14 16:17:51,040 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\merged.json
+[2025-09-14 16:17:51,040 DEBUG Engine] Add existing artifact (move=False): C:\Users\abhil\.bzt-rc
+[2025-09-14 16:17:51,040 DEBUG Engine] Copying C:\Users\abhil\.bzt-rc to C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\.bzt-rc
+[2025-09-14 16:17:51,041 DEBUG Engine] Add existing artifact (move=False): tests/performance/taurus-cloud.yml
+[2025-09-14 16:17:51,041 DEBUG Engine] Copying tests/performance/taurus-cloud.yml to C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\taurus-cloud.yml
+[2025-09-14 16:17:51,041 DEBUG Engine] Set PYTHONPATH to :
+	CURRENT: '' +
+	TEMP: 'C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\python-packages\3.12.6' +
+	USER: 'C:\Users\abhil\.bzt\python-packages\3.12.6'
+[2025-09-14 16:17:51,041 DEBUG Engine] Content of user packages dir: []
+[2025-09-14 16:17:51,042 DEBUG Engine] OS env: OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
+[2025-09-14 16:17:51,042 DEBUG Engine] OS env: TAURUS_ARTIFACTS_DIR=C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949
+[2025-09-14 16:17:51,042 DEBUG root] Closing log handler: C:\Users\abhil\AppData\Local\Temp\bzt_pwoerc9t.log
+[2025-09-14 16:17:51,042 DEBUG root] Switched writing logs to C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\bzt.log
+[2025-09-14 16:17:51,042 DEBUG root] Linting config
+[2025-09-14 16:17:51,043 INFO Engine] Preparing...
+[2025-09-14 16:17:51,044 DEBUG Engine] Module config: consolidator {'class': 'bzt.modules.aggregator.ConsolidatingAggregator'}
+[2025-09-14 16:17:51,044 DEBUG root] Importing module: bzt.modules.aggregator
+[2025-09-14 16:17:51,233 DEBUG root] Loading class: 'ConsolidatingAggregator' from <module 'bzt.modules.aggregator' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\aggregator.py'>
+[2025-09-14 16:17:51,233 DEBUG Engine.consolidator] Buffer scaling setup: percentile 95.0 from [0.0, 50.0, 90.0, 95.0, 99.0, 99.9, 100.0] selected
+[2025-09-14 16:17:51,233 DEBUG Engine] Module config: monitoring {'class': 'bzt.modules.monitoring.Monitoring'}
+[2025-09-14 16:17:51,233 DEBUG root] Importing module: bzt.modules.monitoring
+[2025-09-14 16:17:51,235 DEBUG root] Loading class: 'Monitoring' from <module 'bzt.modules.monitoring' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\monitoring.py'>
+[2025-09-14 16:17:51,235 INFO Engine.monitoring.LocalClient] Using StandardLocalMonitor for engine health monitoring
+[2025-09-14 16:17:51,236 DEBUG Engine] Module config: cloud {'class': 'bzt.modules.blazemeter.CloudProvisioning', 'default-location': 'us-central1-a'}
+[2025-09-14 16:17:51,236 DEBUG root] Importing module: bzt.modules.blazemeter
+[2025-09-14 16:17:51,258 DEBUG root] Loading class: 'CloudProvisioning' from <module 'bzt.modules.blazemeter' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\blazemeter\\__init__.py'>
+[2025-09-14 16:17:51,258 DEBUG Engine] Module config: blazemeter {'class': 'bzt.modules.blazemeter.BlazeMeterUploader'}
+[2025-09-14 16:17:51,258 DEBUG root] Importing module: bzt.modules.blazemeter
+[2025-09-14 16:17:51,258 DEBUG root] Loading class: 'BlazeMeterUploader' from <module 'bzt.modules.blazemeter' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\blazemeter\\__init__.py'>
+[2025-09-14 16:17:51,258 DEBUG Engine.cloud] Installing http client
+[2025-09-14 16:17:51,259 ERROR root] Config Error: You must provide API token to use cloud provisioning
+[2025-09-14 16:17:51,261 DEBUG root] TaurusConfigError: You must provide API token to use cloud provisioning
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\cli.py", line 275, in perform
+    self.engine.prepare()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 220, in prepare
+    self.__prepare_provisioning()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 635, in __prepare_provisioning
+    self.provisioning.prepare()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\modules\blazemeter\cloud_provisioning.py", line 233, in prepare
+    CloudProvisioning.configure_client(self)
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\modules\blazemeter\cloud_provisioning.py", line 406, in configure_client
+    raise TaurusConfigError("You must provide API token to use cloud provisioning")
+[2025-09-14 16:17:51,261 INFO Engine] Post-processing...
+[2025-09-14 16:17:51,262 WARNING Engine.cloud] Part of result data might be missed here due to BM API specifics
+[2025-09-14 16:17:51,262 DEBUG Engine.consolidator] Consolidator buffer[0]: dict_keys([])
+[2025-09-14 16:17:51,263 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\effective.yml
+[2025-09-14 16:17:51,268 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\effective.json
+[2025-09-14 16:17:51,269 INFO root] Artifacts dir: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949
+[2025-09-14 16:17:51,269 WARNING root] Done performing with code: 1
+[2025-09-14 16:17:51,270 DEBUG root] Closing log handler: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-17-51.027949\bzt.log

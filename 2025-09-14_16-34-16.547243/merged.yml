@@ -1,0 +1,29 @@
+---
+execution:
+- concurrency: 500
+  executor: jmeter
+  hold-for: 5m
+  ramp-up: 3m
+  scenario: basic
+modules:
+  blazemeter:
+    token: '********'
+provisioning: cloud
+reporting:
+- module: blazemeter
+  project: Learning
+  report-name: Starter JMeter CI Run
+- criteria:
+  - p95>1200ms for 30s, stop as failed
+  - fail>1% for 20s, stop as failed
+  - avg-rt>800ms for 30s, stop as failed
+  module: passfail
+scenarios:
+  basic:
+    properties:
+      BASE_URL: https://plain-pandas-wonder.loca.lt
+      loops: 1
+      ramp: 60
+      users: 200
+    script: tests/performance/basic_test.jmx
+

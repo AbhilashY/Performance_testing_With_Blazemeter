@@ -1,0 +1,52 @@
+{
+ "modules": {
+  "blazemeter": {
+   "token": "********"
+  }
+ },
+ "provisioning": "cloud",
+ "execution": [
+  {
+   "executor": "jmeter",
+   "scenario": "basic",
+   "concurrency": {
+    "local": 10,
+    "cloud": 500
+   },
+   "ramp-up": {
+    "local": "10s",
+    "cloud": "3m"
+   },
+   "hold-for": {
+    "local": "20s",
+    "cloud": "5m"
+   }
+  }
+ ],
+ "scenarios": {
+  "basic": {
+   "script": "tests/performance/basic_test.jmx",
+   "properties": {
+    "BASE_URL": "http://your-public-host-or-lb:8000",
+    "users": 200,
+    "ramp": 60,
+    "loops": 1
+   }
+  }
+ },
+ "reporting": [
+  {
+   "module": "blazemeter",
+   "report-name": "Starter JMeter CI Run",
+   "project": "Learning"
+  },
+  {
+   "module": "passfail",
+   "criteria": [
+    "p95>1200ms for 30s, stop as failed",
+    "fail>1% for 20s, stop as failed",
+    "avg-rt>800ms for 30s, stop as failed"
+   ]
+  }
+ ]
+}

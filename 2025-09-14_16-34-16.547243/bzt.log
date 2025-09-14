@@ -1,0 +1,493 @@
+[2025-09-14 16:34:16,427 INFO root] Taurus CLI Tool v1.16.45
+[2025-09-14 16:34:16,428 DEBUG root] Build: 14716 Mon Jul 21 08:12:02 UTC 2025
+[2025-09-14 16:34:16,428 DEBUG root] Extended git info:  dd2fd887 Revert release flag
+[2025-09-14 16:34:16,428 DEBUG root] Command-line options: {'log': 'C:\\Users\\abhil\\AppData\\Local\\Temp\\bzt_so8x_v3d.log', 'option': None, 'quiet': None, 'verbose': None, 'no_system_configs': None, 'aliases': []}
+[2025-09-14 16:34:16,428 DEBUG root] Python: CPython 3.12.6
+[2025-09-14 16:34:16,428 DEBUG root] OS: uname_result(system='Windows', node='KnowlEdge', release='11', version='10.0.26100', machine='AMD64')
+[2025-09-14 16:34:16,428 DEBUG root] Path to interpreter: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Scripts\python.exe
+[2025-09-14 16:34:16,428 DEBUG root] Path to packages: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Scripts\\bzt.exe', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312\\DLLs', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312\\Lib', 'C:\\Users\\abhil\\AppData\\Local\\Programs\\Python\\Python312', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\setuptools\\_vendor']
+[2025-09-14 16:34:16,429 DEBUG root] Default python: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Scripts\python.EXE
+[2025-09-14 16:34:16,430 DEBUG root] Default python3: C:\Users\abhil\AppData\Local\Microsoft\WindowsApps\python3.EXE
+[2025-09-14 16:34:16,430 DEBUG root] Using personal config: C:\Users\abhil\.bzt-rc
+[2025-09-14 16:34:16,430 INFO root] Starting with configs: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:34:16,431 INFO Engine] Configuring...
+[2025-09-14 16:34:16,470 DEBUG Engine] Base configs list: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2025-09-14 16:34:16,470 DEBUG Engine.Configuration] Configs: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2025-09-14 16:34:16,488 DEBUG Engine.Configuration] Reading C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\resources/10-base-config.yml as YAML
+[2025-09-14 16:34:16,496 DEBUG Engine] User configs list: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:34:16,496 DEBUG Engine.Configuration] Configs: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:34:16,516 DEBUG Engine.Configuration] Reading C:\Users\abhil\.bzt-rc as YAML
+[2025-09-14 16:34:16,534 DEBUG Engine.Configuration] Reading tests/performance/taurus-cloud.yml as YAML
+[2025-09-14 16:34:16,539 DEBUG Engine.Configuration] Configs: ['C:\\Users\\abhil\\.bzt-rc', 'tests/performance/taurus-cloud.yml']
+[2025-09-14 16:34:16,540 DEBUG Engine.Configuration] Reading C:\Users\abhil\.bzt-rc as YAML
+[2025-09-14 16:34:16,543 DEBUG Engine.Configuration] Reading tests/performance/taurus-cloud.yml as YAML
+[2025-09-14 16:34:16,545 INFO HTTPClient] Proxy settings not set
+[2025-09-14 16:34:16,546 DEBUG Engine] Requesting updates info: https://gettaurus.org/updates/?version=1.16.45&installID=windows-200b741a6a74
+[2025-09-14 16:34:16,546 DEBUG HTTPClient] Making HTTP request GET https://gettaurus.org/updates/?version=1.16.45&installID=windows-200b741a6a74
+[2025-09-14 16:34:16,547 DEBUG urllib3.connectionpool] Starting new HTTPS connection (1): gettaurus.org:443
+[2025-09-14 16:34:16,548 INFO Engine] Artifacts dir: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243
+[2025-09-14 16:34:16,548 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective
+[2025-09-14 16:34:16,549 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.yml
+[2025-09-14 16:34:16,557 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.json
+[2025-09-14 16:34:16,557 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\merged.yml
+[2025-09-14 16:34:16,558 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\merged.yml
+[2025-09-14 16:34:16,559 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\merged.json
+[2025-09-14 16:34:16,559 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\merged.json
+[2025-09-14 16:34:16,559 DEBUG Engine] Add existing artifact (move=False): C:\Users\abhil\.bzt-rc
+[2025-09-14 16:34:16,559 DEBUG Engine] Copying C:\Users\abhil\.bzt-rc to C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\.bzt-rc
+[2025-09-14 16:34:16,560 DEBUG Engine] Add existing artifact (move=False): tests/performance/taurus-cloud.yml
+[2025-09-14 16:34:16,561 DEBUG Engine] Copying tests/performance/taurus-cloud.yml to C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\taurus-cloud.yml
+[2025-09-14 16:34:16,563 DEBUG Engine] Set PYTHONPATH to :
+	CURRENT: '' +
+	TEMP: 'C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\python-packages\3.12.6' +
+	USER: 'C:\Users\abhil\.bzt\python-packages\3.12.6'
+[2025-09-14 16:34:16,563 DEBUG Engine] Content of user packages dir: []
+[2025-09-14 16:34:16,563 DEBUG Engine] OS env: OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
+[2025-09-14 16:34:16,563 DEBUG Engine] OS env: TAURUS_ARTIFACTS_DIR=C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243
+[2025-09-14 16:34:16,564 DEBUG root] Closing log handler: C:\Users\abhil\AppData\Local\Temp\bzt_so8x_v3d.log
+[2025-09-14 16:34:16,565 DEBUG root] Switched writing logs to C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\bzt.log
+[2025-09-14 16:34:16,565 DEBUG root] Linting config
+[2025-09-14 16:34:16,568 INFO Engine] Preparing...
+[2025-09-14 16:34:16,569 DEBUG Engine] Module config: consolidator {'class': 'bzt.modules.aggregator.ConsolidatingAggregator'}
+[2025-09-14 16:34:16,569 DEBUG root] Importing module: bzt.modules.aggregator
+[2025-09-14 16:34:18,017 DEBUG root] Loading class: 'ConsolidatingAggregator' from <module 'bzt.modules.aggregator' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\aggregator.py'>
+[2025-09-14 16:34:18,017 DEBUG Engine.consolidator] Buffer scaling setup: percentile 95.0 from [0.0, 50.0, 90.0, 95.0, 99.0, 99.9, 100.0] selected
+[2025-09-14 16:34:18,017 DEBUG Engine] Module config: monitoring {'class': 'bzt.modules.monitoring.Monitoring'}
+[2025-09-14 16:34:18,017 DEBUG root] Importing module: bzt.modules.monitoring
+[2025-09-14 16:34:18,019 DEBUG root] Loading class: 'Monitoring' from <module 'bzt.modules.monitoring' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\monitoring.py'>
+[2025-09-14 16:34:18,019 INFO Engine.monitoring.LocalClient] Using StandardLocalMonitor for engine health monitoring
+[2025-09-14 16:34:18,019 DEBUG Engine] Module config: cloud {'class': 'bzt.modules.blazemeter.CloudProvisioning', 'default-location': 'us-central1-a'}
+[2025-09-14 16:34:18,019 DEBUG root] Importing module: bzt.modules.blazemeter
+[2025-09-14 16:34:18,040 DEBUG root] Loading class: 'CloudProvisioning' from <module 'bzt.modules.blazemeter' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\blazemeter\\__init__.py'>
+[2025-09-14 16:34:18,041 DEBUG Engine] Module config: blazemeter {'class': 'bzt.modules.blazemeter.BlazeMeterUploader', 'token': '********'}
+[2025-09-14 16:34:18,041 DEBUG root] Importing module: bzt.modules.blazemeter
+[2025-09-14 16:34:18,041 DEBUG root] Loading class: 'BlazeMeterUploader' from <module 'bzt.modules.blazemeter' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\blazemeter\\__init__.py'>
+[2025-09-14 16:34:18,041 DEBUG Engine.cloud] Installing http client
+[2025-09-14 16:34:18,041 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/accounts None
+[2025-09-14 16:34:18,041 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/accounts
+[2025-09-14 16:34:18,041 DEBUG urllib3.connectionpool] Starting new HTTPS connection (1): a.blazemeter.com:443
+[2025-09-14 16:34:19,566 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/accounts HTTP/1.1" 200 2396
+[2025-09-14 16:34:19,566 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [
+        {
+            "id": 2159397,
+            "name": "Default Account",
+            "thumbnailUrl": null,
+            "salesforceId": null,
+            "totangoId": null,
+            "apiKeyExp
+[2025-09-14 16:34:19,567 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/workspaces?accountId=2159397&enabled=true&limit=100&skip=0 None
+[2025-09-14 16:34:19,567 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/workspaces?accountId=2159397&enabled=true&limit=100&skip=0
+[2025-09-14 16:34:19,842 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/workspaces?accountId=2159397&enabled=true&limit=100&skip=0 HTTP/1.1" 200 692
+[2025-09-14 16:34:19,843 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [
+        {
+            "id": 2237461,
+            "name": "Default workspace",
+            "userId": 2691308,
+            "created": 1757883626,
+            "updated": 1757883628,
+            "enabl
+[2025-09-14 16:34:19,843 DEBUG Engine] Module config: jmeter {'class': 'bzt.modules.jmeter.JMeterExecutor', 'protocol-handlers': {'http': 'bzt.jmx.http.HTTPProtocolHandler', 'mqtt': 'bzt.jmx.mqtt.MQTTProtocolHandler', 'grpc': 'bzt.jmx.grpc.GRPCProtocolHandler'}, 'plugins': ['jpgc-casutg', 'jpgc-dummy', 'jpgc-ffw', 'jpgc-fifo', 'jpgc-functions', 'jpgc-json', 'jpgc-perfmon', 'jpgc-prmctl', 'jpgc-tst'], 'properties': {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': ''}}
+[2025-09-14 16:34:19,843 DEBUG root] Importing module: bzt.modules.jmeter
+[2025-09-14 16:34:19,843 DEBUG root] Loading class: 'JMeterExecutor' from <module 'bzt.modules.jmeter' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\jmeter.py'>
+[2025-09-14 16:34:19,845 DEBUG Engine.cloud.ProjectFinder] Parsed test link: None
+[2025-09-14 16:34:19,845 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/user None
+[2025-09-14 16:34:19,845 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/user
+[2025-09-14 16:34:20,692 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/user HTTP/1.1" 200 2087
+[2025-09-14 16:34:20,692 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 2691308,
+        "email": "abhiyadav487@gmail.com",
+        "passwordUpdateTime": 1757883624,
+        "access": 1757885659,
+        "login": 1757883633,
+        "firstName": "Abhilash
+[2025-09-14 16:34:20,693 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/accounts None
+[2025-09-14 16:34:20,693 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/accounts
+[2025-09-14 16:34:20,945 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/accounts HTTP/1.1" 200 2396
+[2025-09-14 16:34:20,945 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [
+        {
+            "id": 2159397,
+            "name": "Default Account",
+            "thumbnailUrl": null,
+            "salesforceId": null,
+            "totangoId": null,
+            "apiKeyExp
+[2025-09-14 16:34:20,945 DEBUG Engine.cloud.ProjectFinder] Using default account: {'id': 2159397, 'name': 'Default Account', 'thumbnailUrl': None, 'salesforceId': None, 'totangoId': None, 'apiKeyExpiration': -1, 'inviteContactEmail': None, 'inviteContactName': None, 'appUrl': 'https://a.blazemeter.com', 'jetLagUrl': None, 'jetpackUrl': None, 'jmeterPluginsUrl': None, 'disclaimerMessage': None, 'sessionDelayedStart': 180, 'migratedToV4': 1757883624, 'taurusCloudUrl': None, 'jetlagJavaPath': None, 'underMigration': None, 'runscopeUrl': None, 'siteId': None, 'plaEnabled': False, 'domainName': None, 'additionalDomains': None, 'calculateTelemetry': None, 'teamId': None, 'blockRunningTests': False, 'enabled': True, 'bzmSessionInactivityTimeoutMinutes': -1, 'onGoingPCMigration': None, 'jmeterAutoDetect': None, 'enableAnomalyDetection': True, 'welcomeScreenLinkText': None, 'welcomeScreenLinkUrl': None, 'aiConsent': None, 'doduoPort': None, 'displayErrorsResponseBody': True, 'awsCustomerIdentifier': None, 'awsProductCode': None, 'awsCustomerAWSAccountId': None, 'ssoGroupsTransitionPeriodFinished': False, 'customerMessage': None, 'customerMessageFrequencyHours': 0, 'created': 1757883628, 'updated': 1757883628, 'configuration': None, 'owner': {'id': 2691308, 'email': 'abhiyadav487@gmail.com', 'displayName': 'Abhilash Kolla', 'firstName': 'Abhilash', 'lastName': 'Kolla'}, 'membersCount': 1, 'workspacesCount': 1, 'isPayingAccount': False, 'isConcurrencyControlEnabled': False, 'isHealthCheckEnabled': False, 'isAnomalyDetectionEnabled': False}
+[2025-09-14 16:34:20,945 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/workspaces/2237461 None
+[2025-09-14 16:34:20,945 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/workspaces/2237461
+[2025-09-14 16:34:21,168 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/workspaces/2237461 HTTP/1.1" 200 None
+[2025-09-14 16:34:21,444 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 2237461,
+        "name": "Default workspace",
+        "userId": 2691308,
+        "created": 1757883626,
+        "updated": 1757883628,
+        "enabled": true,
+        "dedicatedIpsEn
+[2025-09-14 16:34:21,445 DEBUG Engine.cloud.ProjectFinder] Using first workspace: {'id': 2237461, 'name': 'Default workspace', 'userId': 2691308, 'created': 1757883626, 'updated': 1757883628, 'enabled': True, 'dedicatedIpsEnabled': True, 'privateLocationsEnabled': True, 'owner': {'id': 2691308, 'email': 'abhiyadav487@gmail.com', 'displayName': 'Abhilash Kolla'}, 'membersCount': 1, 'allowance': {'amount': 10, 'type': 'credits'}, 'accountId': 2159397, 'locations': [{'id': 'harbor-5591335d8588531f5cde3a04', 'title': 'Sandbox', 'name': 'Sandbox', 'provider': 'Sandbox', 'limits': {'threadsPerEngine': 20, 'concurrency': 20, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': True, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': False}, 'isDisabled': False}, {'id': 'us-east4-a', 'title': 'US East (Virginia, Google)', 'name': 'US East (Virginia)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-east1-b', 'title': 'US East (South Carolina, Google)', 'name': 'US East (South Carolina)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-west1-a', 'title': 'US West (Oregon, Google)', 'name': 'US West (Oregon)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-central1-a', 'title': 'US Central (Iowa, Google)', 'name': 'US Central (Iowa)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'northamerica-northeast1-a', 'title': 'Canada East (Montreal, Google)', 'name': 'Canada East (Montreal)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'europe-west2-a', 'title': 'EU West (London, Google)', 'name': 'EU West (London)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'europe-west3-a', 'title': 'EU West (Frankfurt, Google)', 'name': 'EU West (Frankfurt)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'europe-west1-b', 'title': 'EU West (Belgium, Google)', 'name': 'EU West (Belgium)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'europe-west4-b', 'title': 'EU West (Netherlands, Google)', 'name': 'EU West (Netherlands)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'asia-east1-a', 'title': 'Asia East (Taiwan, Google)', 'name': 'Asia East (Taiwan)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'asia-northeast1-a', 'title': 'Asia Northeast (Japan, Google)', 'name': 'Asia Northeast (Japan)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'asia-southeast1-a', 'title': 'Asia Southeast (Singapore, Google)', 'name': 'Asia Southeast (Singapore)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'asia-south1-a', 'title': 'Asia South (Mumbai, Google)', 'name': 'Asia South (Mumbai)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'australia-southeast1-a', 'title': 'Australia (Sydney, Google)', 'name': 'Australia (Sydney)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'southamerica-east1-a', 'title': 'Brazil (Sao Paulo, Google)', 'name': 'Brazil (Sao Paulo)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'asia-northeast2-a', 'title': 'Japan (Osaka, Google)', 'name': 'Japan (Osaka)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-west2-a', 'title': 'US West (California, Google)', 'name': 'US West (California)', 'provider': 'Google Cloud Platform', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-east-1', 'title': 'US East (Virginia, AWS)', 'name': 'US East (Virginia)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-east-2', 'title': 'US East (Ohio, AWS)', 'name': 'US East (Ohio)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-west-1', 'title': 'US West (N.California, AWS)', 'name': 'US West (N.California)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'us-west-2', 'title': 'US West (Oregon, AWS)', 'name': 'US West (Oregon)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'ca-central-1', 'title': 'Canada (Central, AWS)', 'name': 'Canada (Central)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'eu-west-1', 'title': 'EU West (Ireland, AWS)', 'name': 'EU West (Ireland)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'eu-west-2', 'title': 'EU West (London, AWS)', 'name': 'EU West (London)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'eu-west-3', 'title': 'EU West (Paris, AWS)', 'name': 'EU West (Paris)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'eu-central-1', 'title': 'EU Central (Frankfurt, AWS)', 'name': 'EU Central (Frankfurt)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'ap-northeast-1', 'title': 'Asia Pacific (Tokyo, AWS)', 'name': 'Asia Pacific (Tokyo)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'ap-south-1', 'title': 'Asia Pacific (Mumbai, AWS)', 'name': 'Asia Pacific (Mumbai)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'ap-northeast-2', 'title': 'Asia Pacific (Seoul, AWS)', 'name': 'Asia Pacific (Seoul)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'ap-southeast-1', 'title': 'Asia Pacific (Singapore, AWS)', 'name': 'Asia Pacific (Singapore)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'ap-southeast-2', 'title': 'Australia (Sydney, AWS)', 'name': 'Australia (Sydney)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'sa-east-1', 'title': 'South America (Sao Paulo, AWS)', 'name': 'South America (Sao Paulo)', 'provider': 'Amazon Web Services', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': True}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-east-us-1', 'title': 'US East (Virginia, Azure)', 'name': 'US East (Virginia)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-east-us-2', 'title': 'US East 2 (Virginia, Azure)', 'name': 'US East 2 (Virginia)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-west-us-1', 'title': 'US West (California, Azure)', 'name': 'US West (California)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-west-us-2', 'title': 'US West 2 (Washington, Azure)', 'name': 'US West 2 (US West 2)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-us-west-central', 'title': 'US West Central (Wyoming, Azure)', 'name': 'US West Central (US West Central)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-central-us-1', 'title': 'US Central (Iowa, Azure)', 'name': 'US Central (Iowa)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-north-central-us-1', 'title': 'US North Central (Illinois, Azure)', 'name': 'US North Central (Illinois)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-south-central-us-1', 'title': 'US South Central (Texas, Azure)', 'name': 'US South Central (Texas)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-east-ca', 'title': 'Canada East (Quebec City, Azure)', 'name': 'Canada East (Quebec City)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-central-ca', 'title': 'Canada Central (Toronto, Azure)', 'name': 'Canada Central (Toronto)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-west-europe-1', 'title': 'EU West (Netherlands, Azure)', 'name': 'EU West (Netherlands)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-north-europe-1', 'title': 'EU North (Ireland, Azure)', 'name': 'EU North (Ireland)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-eu-west-3', 'title': 'UK West (Cardiff, Azure)', 'name': 'UK West (Cardiff)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-eu-west-2', 'title': 'UK South (London, Azure)', 'name': 'UK South (London)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-japan-east-1', 'title': 'Japan East (Tokyo, Azure)', 'name': 'Japan East (Tokyo, Saitama)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-japan-west-1', 'title': 'Japan West (Osaka, Azure)', 'name': 'Japan West (Osaka)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-ap-northeast-1', 'title': 'Korea Central (Seoul, Azure)', 'name': 'Korea Central (Seoul)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-ap-northeast-2', 'title': 'Korea South (Busan, Azure)', 'name': 'Korea South (Busan)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-east-asia-1', 'title': 'East Asia (Hong Kong, Azure)', 'name': 'East Asia (Hong Kong)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-southeast-asia-1', 'title': 'Southeast Asia (Singapore, Azure)', 'name': 'Southeast Asia (Singapore)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-central-asia-1', 'title': 'Central India (Pune, Azure)', 'name': 'Central India (Pune)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-central-asia-2', 'title': 'West India (Mumbai, Azure)', 'name': 'West India (Mumbai)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-central-asia-3', 'title': 'South India (Chennai, Azure)', 'name': 'South India (Chennai)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-east-au-1', 'title': 'Australia East (New South Wales, Azure)', 'name': 'Australia East (New South Wales)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-southeast-au-1', 'title': 'Australia Southeast (Victoria, Azure)', 'name': 'Australia Southeast (Victoria)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'azure-brazil-south-1', 'title': 'Brazil South (Sao Paulo, Azure)', 'name': 'Brazil South (Sao Paulo)', 'provider': 'Microsoft Azure', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False}, 'sandbox': False, 'purposes': {'load': True, 'functional': False, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-5ab3c64ec8589f914c7b25db', 'title': 'US East (Virginia) - Functional GUI Test', 'name': 'US East (Virginia) - Functional GUI Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': False, 'grid': True, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-5d25f94f9950ce73cd105f53', 'title': 'EU West (London) - Functional GUI Test', 'name': 'EU West (London) - Functional GUI Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': False, 'grid': True, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-5d25f95f206f10730f21f1b4', 'title': 'US West (Oregon) - Functional GUI Test', 'name': 'US West (Oregon) - Functional GUI Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': False, 'grid': True, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-58d3b97ff132adc0347b23c6', 'title': 'Functional Testing Default Location', 'name': 'Functional Testing Default Location', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-59464ffd67f3bf63cb7b23c9', 'title': 'US East (S. Carolina) - Functional Test', 'name': 'US East (S. Carolina) - Functional Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-594662d6e6e960aedb7b23c7', 'title': 'US West (Oregon) - Functional Test', 'name': 'US West (Oregon) - Functional Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-59466cb1e4d6a296e37b23c8', 'title': 'EU West (Belgium) - Functional Test', 'name': 'EU West (Belgium) - Functional Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-5946708a65e00138e57b23c6', 'title': 'EU West (London) - Functional Test', 'name': 'EU West (London) - Functional Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-59467342e4d6a205e67b23c6', 'title': 'Asia Pacific (Singapore) - Functional Test', 'name': 'Asia Pacific (Singapore) - Functional Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}, {'id': 'harbor-5946756fe4d6a204e37b23c6', 'title': 'Australia (Sydney) - Functional Test', 'name': 'Australia (Sydney) - Functional Test', 'provider': 'Public Locations', 'limits': {'threadsPerEngine': 50, 'concurrency': 50, 'engines': 0, 'duration': 20}, 'capabilities': {'dedicatedIps': False, 'isPrivileged': True}, 'sandbox': False, 'purposes': {'load': False, 'functional': True, 'grid': False, 'serviceMock': False, 'delphix': True}, 'isDisabled': False}], 'activeMember': {'id': 2691308, 'email': 'abhiyadav487@gmail.com', 'displayName': 'Abhilash Kolla', 'roles': ['manager'], 'enabled': True, 'access': 1757883627}}
+[2025-09-14 16:34:21,446 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/user None
+[2025-09-14 16:34:21,446 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/user
+[2025-09-14 16:34:21,619 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/user HTTP/1.1" 200 2087
+[2025-09-14 16:34:21,620 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 2691308,
+        "email": "abhiyadav487@gmail.com",
+        "passwordUpdateTime": 1757883624,
+        "access": 1757885661,
+        "login": 1757883633,
+        "firstName": "Abhilash
+[2025-09-14 16:34:21,620 DEBUG Engine.cloud.ProjectFinder] Looking for default project: 2558530
+[2025-09-14 16:34:21,621 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/projects/2558530 None
+[2025-09-14 16:34:21,621 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/projects/2558530
+[2025-09-14 16:34:21,831 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/projects/2558530 HTTP/1.1" 200 326
+[2025-09-14 16:34:21,832 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 2558530,
+        "name": "Default project",
+        "userId": null,
+        "description": null,
+        "created": 1757883626,
+        "updated": 1757883626,
+        "workspaceId": 2
+[2025-09-14 16:34:21,832 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/tests?projectId=2558530&name=Taurus+Cloud+Test&limit=100&skip=0 None
+[2025-09-14 16:34:21,832 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/tests?projectId=2558530&name=Taurus+Cloud+Test&limit=100&skip=0
+[2025-09-14 16:34:22,362 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/tests?projectId=2558530&name=Taurus+Cloud+Test&limit=100&skip=0 HTTP/1.1" 200 183
+[2025-09-14 16:34:22,362 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [],
+    "request_id": "68c734de4ecd9",
+    "cached": false,
+    "limit": 100,
+    "skip": 0,
+    "total": 0,
+    "hidden": 0
+}
+[2025-09-14 16:34:22,363 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/workspaces/2237461 None
+[2025-09-14 16:34:22,363 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/workspaces/2237461
+[2025-09-14 16:34:22,571 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/workspaces/2237461 HTTP/1.1" 200 None
+[2025-09-14 16:34:22,794 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 2237461,
+        "name": "Default workspace",
+        "userId": 2691308,
+        "created": 1757883626,
+        "updated": 1757883628,
+        "enabled": true,
+        "dedicatedIpsEn
+[2025-09-14 16:34:22,822 DEBUG Engine.jmeter] Replacing JMX path tests/performance/data/users.csv with users.csv
+[2025-09-14 16:34:22,822 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\basic_test.jmx
+[2025-09-14 16:34:22,822 DEBUG JMX] Saving JMX to: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\basic_test.jmx
+[2025-09-14 16:34:22,823 DEBUG Engine.cloud] All resource files are: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\2025-09-14_16-34-16.547243\\basic_test.jmx', 'tests/performance/data/users.csv']
+[2025-09-14 16:34:22,823 DEBUG Engine.cloud] Replace file names in config: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\2025-09-14_16-34-16.547243\\basic_test.jmx', 'tests/performance/data/users.csv'] with ['basic_test.jmx', 'users.csv']
+[2025-09-14 16:34:22,824 DEBUG Engine.cloud] Replaced tests/performance/data/users.csv with users.csv
+[2025-09-14 16:34:22,824 DEBUG Engine.cloud] Replaced C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\basic_test.jmx with basic_test.jmx
+[2025-09-14 16:34:22,824 DEBUG Engine.cloud] Remove blazemeter for Cloud provisioning: {'module': 'blazemeter', 'report-name': 'Starter JMeter CI Run', 'project': 'Learning'}
+[2025-09-14 16:34:22,824 DEBUG Engine] New artifact filename: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\cloud
+[2025-09-14 16:34:22,824 DEBUG root] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\cloud.yml
+[2025-09-14 16:34:22,827 DEBUG root] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\cloud.json
+[2025-09-14 16:34:22,827 DEBUG Engine.cloud] Creating new test
+[2025-09-14 16:34:22,827 DEBUG Engine.cloud] Request: POST https://a.blazemeter.com/api/v4/tests {
+ "name": "Taurus Cloud Test",
+ "projectId": 2558530,
+ "configuration": {
+  "type": "taurus",
+  "plugins": {
+   "taurus": {
+    "filename": ""
+   }
+  }
+ }
+}
+[2025-09-14 16:34:22,827 DEBUG HTTPClient] Making HTTP request POST https://a.blazemeter.com/api/v4/tests
+[2025-09-14 16:34:23,126 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "POST /api/v4/tests HTTP/1.1" 201 1871
+[2025-09-14 16:34:23,127 DEBUG Engine.cloud] Response [201]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 15033363,
+        "name": "Taurus Cloud Test",
+        "isNewTest": true,
+        "userId": 2691308,
+        "created": 1757885663,
+        "updated": 1757885663,
+        "creatorClie
+[2025-09-14 16:34:23,127 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/tests/15033363/files None
+[2025-09-14 16:34:23,127 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/tests/15033363/files
+[2025-09-14 16:34:23,412 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/tests/15033363/files HTTP/1.1" 200 117
+[2025-09-14 16:34:23,412 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [],
+    "request_id": "68c734df43977",
+    "cached": false
+}
+[2025-09-14 16:34:23,412 DEBUG Engine.cloud] Test files: []
+[2025-09-14 16:34:23,414 DEBUG Engine.cloud] Uploading files into the test: ['C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\tests\\performance\\data\\users.csv', 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\2025-09-14_16-34-16.547243\\basic_test.jmx']
+[2025-09-14 16:34:23,455 DEBUG Engine.cloud] Request: POST https://a.blazemeter.com/api/v4/tests/15033363/files b'--===============5957828320727488993==\r\nContent-Disposition: file; name="script"; filename="taurus.yml"\r\nContent-Type: application/octet-stream\r\n\r\n---\nexecution:\n- concurrency: 500\n  executor: jmeter\n  files:\n  - users.csv\n  hold-for: 5m\n  locations:\n    u'
+[2025-09-14 16:34:23,455 DEBUG HTTPClient] Making HTTP request POST https://a.blazemeter.com/api/v4/tests/15033363/files
+[2025-09-14 16:34:24,365 DEBUG urllib3.connectionpool] https://gettaurus.org:443 "GET /updates/?version=1.16.45&installID=windows-200b741a6a74 HTTP/1.1" 500 1096
+[2025-09-14 16:34:24,366 DEBUG Engine] Failed to check for updates, server returned 5xx NoneType: None
+
+[2025-09-14 16:34:24,366 WARNING Engine] Failed to check for updates, server returned 5xx.
+[2025-09-14 16:34:25,014 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "POST /api/v4/tests/15033363/files HTTP/1.1" 201 2077
+[2025-09-14 16:34:25,014 DEBUG Engine.cloud] Response [201]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 15033363,
+        "isNewTest": true,
+        "name": "Taurus Cloud Test",
+        "userId": 2691308,
+        "creatorClientId": "Taurus",
+        "overrideExecutions": [
+            {
+[2025-09-14 16:34:25,014 DEBUG Engine.cloud] Request: PATCH https://a.blazemeter.com/api/v4/tests/15033363 {
+ "configuration": {
+  "executionType": null
+ }
+}
+[2025-09-14 16:34:25,014 DEBUG HTTPClient] Making HTTP request PATCH https://a.blazemeter.com/api/v4/tests/15033363
+[2025-09-14 16:34:25,252 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "PATCH /api/v4/tests/15033363 HTTP/1.1" 200 4391
+[2025-09-14 16:34:25,252 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 15033363,
+        "isNewTest": true,
+        "name": "Taurus Cloud Test",
+        "userId": 2691308,
+        "creatorClientId": "Taurus",
+        "overrideExecutions": [
+            {
+[2025-09-14 16:34:25,252 DEBUG Engine.cloud] Request: PATCH https://a.blazemeter.com/api/v4/tests/15033363 {
+ "shouldSendReportEmail": false
+}
+[2025-09-14 16:34:25,252 DEBUG HTTPClient] Making HTTP request PATCH https://a.blazemeter.com/api/v4/tests/15033363
+[2025-09-14 16:34:25,509 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "PATCH /api/v4/tests/15033363 HTTP/1.1" 200 4393
+[2025-09-14 16:34:25,509 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 15033363,
+        "isNewTest": true,
+        "name": "Taurus Cloud Test",
+        "userId": 2691308,
+        "creatorClientId": "Taurus",
+        "overrideExecutions": [
+            {
+[2025-09-14 16:34:25,510 DEBUG Engine.cloud] Request: PATCH https://a.blazemeter.com/api/v4/tests/15033363 {
+ "overrideExecutions": []
+}
+[2025-09-14 16:34:25,510 DEBUG HTTPClient] Making HTTP request PATCH https://a.blazemeter.com/api/v4/tests/15033363
+[2025-09-14 16:34:25,796 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "PATCH /api/v4/tests/15033363 HTTP/1.1" 200 3885
+[2025-09-14 16:34:25,796 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 15033363,
+        "isNewTest": true,
+        "name": "Taurus Cloud Test",
+        "userId": 2691308,
+        "creatorClientId": "Taurus",
+        "overrideExecutions": [],
+        "ex
+[2025-09-14 16:34:25,796 DEBUG Engine.cloud] Request: PATCH https://a.blazemeter.com/api/v4/tests/15033363 {
+ "configuration": {
+  "scriptType": "taurus"
+ }
+}
+[2025-09-14 16:34:25,796 DEBUG HTTPClient] Making HTTP request PATCH https://a.blazemeter.com/api/v4/tests/15033363
+[2025-09-14 16:34:26,061 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "PATCH /api/v4/tests/15033363 HTTP/1.1" 200 3957
+[2025-09-14 16:34:26,061 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "id": 15033363,
+        "isNewTest": true,
+        "name": "Taurus Cloud Test",
+        "userId": 2691308,
+        "creatorClientId": "Taurus",
+        "overrideExecutions": [],
+        "ex
+[2025-09-14 16:34:26,061 DEBUG Engine.cloud] Request: POST https://a.blazemeter.com/api/v4/tests/15033363/validate {
+ "files": [
+  {
+   "fileName": "taurus.yml"
+  }
+ ],
+ "performDataMerge": false
+}
+[2025-09-14 16:34:26,061 DEBUG HTTPClient] Making HTTP request POST https://a.blazemeter.com/api/v4/tests/15033363/validate
+[2025-09-14 16:34:26,437 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "POST /api/v4/tests/15033363/validate HTTP/1.1" 200 207
+[2025-09-14 16:34:26,438 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": {
+        "success": true,
+        "files": {
+            "taurus.yml": true
+        }
+    },
+    "request_id": "68c734e233363",
+    "cached": false
+}
+[2025-09-14 16:34:26,438 INFO Engine.cloud] Please keep in mind that validation can take time.
+[2025-09-14 16:34:26,438 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/tests/15033363/validations None
+[2025-09-14 16:34:26,438 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/tests/15033363/validations
+[2025-09-14 16:34:26,754 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/tests/15033363/validations HTTP/1.1" 200 1130
+[2025-09-14 16:34:26,755 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [
+        {
+            "status": 5,
+            "timestamp": 1757885666,
+            "fileName": "taurus.yml",
+            "errors": [],
+            "totalDuration": 0,
+            "totalConcurrency
+[2025-09-14 16:34:26,755 DEBUG Engine.cloud] Validation error: Unable to validate by https://a.blazemeter.com/api/v4/tests/15033363/validations.
+[2025-09-14 16:34:26,755 DEBUG Engine.cloud] Unsuccessful validation attempt [1]. Retrying...
+[2025-09-14 16:34:27,755 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/tests/15033363/validations None
+[2025-09-14 16:34:27,755 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/tests/15033363/validations
+[2025-09-14 16:34:28,039 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/tests/15033363/validations HTTP/1.1" 200 1130
+[2025-09-14 16:34:28,040 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [
+        {
+            "status": 5,
+            "timestamp": 1757885666,
+            "fileName": "taurus.yml",
+            "errors": [],
+            "totalDuration": 0,
+            "totalConcurrency
+[2025-09-14 16:34:28,040 DEBUG Engine.cloud] Validation error: Unable to validate by https://a.blazemeter.com/api/v4/tests/15033363/validations.
+[2025-09-14 16:34:28,040 DEBUG Engine.cloud] Unsuccessful validation attempt [2]. Retrying...
+[2025-09-14 16:34:29,041 DEBUG Engine.cloud] Request: GET https://a.blazemeter.com/api/v4/tests/15033363/validations None
+[2025-09-14 16:34:29,041 DEBUG HTTPClient] Making HTTP request GET https://a.blazemeter.com/api/v4/tests/15033363/validations
+[2025-09-14 16:34:29,341 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "GET /api/v4/tests/15033363/validations HTTP/1.1" 200 4760
+[2025-09-14 16:34:29,344 DEBUG Engine.cloud] Response [200]: {
+    "api_version": 4,
+    "error": null,
+    "result": [
+        {
+            "status": 100,
+            "timestamp": 1757885668,
+            "fileName": "taurus.yml",
+            "designatedJmeterVersions": [
+                "5.6.3"
+            ],
+    
+[2025-09-14 16:34:29,345 WARNING Engine.cloud] Validation warning: Criteria string is malformed in its timeframe part: values other than 1 minute are not supported
+[2025-09-14 16:34:29,345 WARNING Engine.cloud] Validation warning: Criteria string is malformed in its timeframe part: values other than 1 minute are not supported
+[2025-09-14 16:34:29,347 WARNING Engine.cloud] Validation warning: Criteria string is malformed in its timeframe part: values other than 1 minute are not supported
+[2025-09-14 16:34:29,352 DEBUG Engine.cloud] Remove passfail for Cloud provisioning: {'module': 'passfail', 'criteria': ['p95>1200ms for 30s, stop as failed', 'fail>1% for 20s, stop as failed', 'avg-rt>800ms for 30s, stop as failed']}
+[2025-09-14 16:34:29,352 DEBUG Engine] Module config: final-stats {'class': 'bzt.modules.reporting.FinalStatus'}
+[2025-09-14 16:34:29,352 DEBUG root] Importing module: bzt.modules.reporting
+[2025-09-14 16:34:29,361 DEBUG root] Loading class: 'FinalStatus' from <module 'bzt.modules.reporting' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\reporting.py'>
+[2025-09-14 16:34:29,361 DEBUG Engine] Module config: console {'class': 'bzt.modules.console.ConsoleStatusReporter'}
+[2025-09-14 16:34:29,361 DEBUG root] Importing module: bzt.modules.console
+[2025-09-14 16:34:29,361 DEBUG root] Loading class: 'ConsoleStatusReporter' from <module 'bzt.modules.console' from 'C:\\Users\\abhil\\OneDrive\\Desktop\\Das\\Blaze_Meter\\blazemeter-jmeter-starter\\.venv\\Lib\\site-packages\\bzt\\modules\\console.py'>
+[2025-09-14 16:34:29,361 DEBUG Engine.console] Can't use 'console' screen, trying 'gui'
+[2025-09-14 16:34:29,366 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.yml
+[2025-09-14 16:34:29,371 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.json
+[2025-09-14 16:34:29,372 INFO Engine] Starting...
+[2025-09-14 16:34:29,372 DEBUG Engine] Startup <bzt.modules.monitoring.Monitoring object at 0x000001BBCFB35580>
+[2025-09-14 16:34:29,372 DEBUG Engine] Startup <bzt.modules.aggregator.ConsolidatingAggregator object at 0x000001BBB9486000>
+[2025-09-14 16:34:29,372 DEBUG Engine] Startup <bzt.modules.reporting.FinalStatus object at 0x000001BBB9412C30>
+[2025-09-14 16:34:29,372 DEBUG Engine] Startup <bzt.modules.console.ConsoleStatusReporter object at 0x000001BBD1817650>
+[2025-09-14 16:34:29,372 INFO Engine.console] Waiting for results...
+[2025-09-14 16:34:29,372 DEBUG Engine] Startup <bzt.modules.blazemeter.cloud_provisioning.CloudProvisioning object at 0x000001BBB97AF590>
+[2025-09-14 16:34:29,372 INFO Engine.cloud.ProjectFinder.CloudTaurusTest] Initiating cloud test with https://a.blazemeter.com ...
+[2025-09-14 16:34:29,372 DEBUG Engine.cloud] Request: POST https://a.blazemeter.com/api/v4/tests/15033363/start None
+[2025-09-14 16:34:29,373 DEBUG HTTPClient] Making HTTP request POST https://a.blazemeter.com/api/v4/tests/15033363/start
+[2025-09-14 16:34:29,565 DEBUG urllib3.connectionpool] https://a.blazemeter.com:443 "POST /api/v4/tests/15033363/start HTTP/1.1" 400 209
+[2025-09-14 16:34:29,566 DEBUG Engine.cloud] Response [400]: {
+    "error": {
+        "code": 400,
+        "message": "Bad Request: Concurrency is exceeding account's plan concurrency."
+    },
+    "api_version": 4,
+    "result": null,
+    "request_id": "68c734e57e839"
+}
+[2025-09-14 16:34:29,678 DEBUG Engine] API call error https://a.blazemeter.com/api/v4/tests/15033363/start: {'code': 400, 'message': "Bad Request: Concurrency is exceeding account's plan concurrency."}:
+Traceback (most recent call last):
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 254, in run
+    self._startup()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 233, in _startup
+    module.startup()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\modules\blazemeter\cloud_provisioning.py", line 410, in startup
+    self.results_url = self.router.launch_test()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\modules\blazemeter\cloud_test.py", line 182, in launch_test
+    self.master = self._test.start(as_functional=self.test_type in (FUNC_API_TEST_TYPE, FUNC_GUI_TEST_TYPE))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\bza.py", line 588, in start
+    resp = self._request(url, method='POST')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\bza.py", line 163, in _request
+    raise TaurusNetworkError("API call error %s: %s" % (url, result['error']))
+bzt.TaurusNetworkError: API call error https://a.blazemeter.com/api/v4/tests/15033363/start: {'code': 400, 'message': "Bad Request: Concurrency is exceeding account's plan concurrency."}
+
+[2025-09-14 16:34:29,678 WARNING Engine] Please wait for graceful shutdown...
+[2025-09-14 16:34:29,679 INFO Engine] Shutting down...
+[2025-09-14 16:34:29,679 DEBUG Engine] Current stop reason: API call error https://a.blazemeter.com/api/v4/tests/15033363/start: {'code': 400, 'message': "Bad Request: Concurrency is exceeding account's plan concurrency."}
+[2025-09-14 16:34:29,680 DEBUG Engine.console] No logger_handler or orig_stream was detected
+[2025-09-14 16:34:29,682 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.yml
+[2025-09-14 16:34:29,695 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.json
+[2025-09-14 16:34:29,695 ERROR root] Network Error: API call error https://a.blazemeter.com/api/v4/tests/15033363/start: {'code': 400, 'message': "Bad Request: Concurrency is exceeding account's plan concurrency."}
+[2025-09-14 16:34:29,764 DEBUG root] TaurusNetworkError: API call error https://a.blazemeter.com/api/v4/tests/15033363/start: {'code': 400, 'message': "Bad Request: Concurrency is exceeding account's plan concurrency."}
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\cli.py", line 276, in perform
+    self.engine.run()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 277, in run
+    reraise(exc_info, exc_value)
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\utils.py", line 111, in reraise
+    raise exc
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 254, in run
+    self._startup()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\engine\engine.py", line 233, in _startup
+    module.startup()
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\modules\blazemeter\cloud_provisioning.py", line 410, in startup
+    self.results_url = self.router.launch_test()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\modules\blazemeter\cloud_test.py", line 182, in launch_test
+    self.master = self._test.start(as_functional=self.test_type in (FUNC_API_TEST_TYPE, FUNC_GUI_TEST_TYPE))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\bza.py", line 588, in start
+    resp = self._request(url, method='POST')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\.venv\Lib\site-packages\bzt\bza.py", line 163, in _request
+    raise TaurusNetworkError("API call error %s: %s" % (url, result['error']))
+[2025-09-14 16:34:29,764 INFO Engine] Post-processing...
+[2025-09-14 16:34:29,765 WARNING Engine.cloud] Part of result data might be missed here due to BM API specifics
+[2025-09-14 16:34:29,765 DEBUG Engine.consolidator] Consolidator buffer[0]: dict_keys([])
+[2025-09-14 16:34:29,765 INFO Engine.final-stats] Test duration: 0:00:00
+[2025-09-14 16:34:29,766 DEBUG Engine.console] No logger_handler or orig_stream was detected
+[2025-09-14 16:34:29,768 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.yml
+[2025-09-14 16:34:29,774 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\effective.json
+[2025-09-14 16:34:29,774 INFO root] Artifacts dir: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243
+[2025-09-14 16:34:29,775 WARNING root] Done performing with code: 1
+[2025-09-14 16:34:29,776 DEBUG root] Closing log handler: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-34-16.547243\bzt.log

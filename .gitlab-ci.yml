@@ -1,0 +1,28 @@
+stages:
+  - perf
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+perf_test:
+  image: blazemeter/taurus:latest
+  stage: perf
+  services:
+    - name: python:3.12-slim
+      alias: app
+  before_script:
+    - python --version || true
+  script:
+    - echo "Starting sample API..."
+    - >
+      docker run -d --name starter_api -p 8000:8000
+      -v "$CI_PROJECT_DIR/app":/srv/app -w /srv/app
+      python:3.12-slim
+      bash -lc "pip install -r requirements.txt && python app.py"
+    - echo "Waiting for API..."
+    - for i in `seq 1 60`; do curl -sf http://127.0.0.1:8000/health && break || sleep 1; done
+    - bzt tests/performance/taurus-local.yml -o scenarios.basic.properties.BASE_URL=http://127.0.0.1:8000
+  artifacts:
+    when: always
+    paths:
+      - artifacts/**

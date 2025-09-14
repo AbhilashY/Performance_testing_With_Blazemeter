@@ -1,0 +1,24 @@
+---
+execution:
+- concurrency: 50
+  executor: jmeter
+  hold-for: 2m
+  ramp-up: 30s
+  scenario: basic
+  throughput: 200
+reporting:
+- module: console
+- criteria:
+  - p95>1200ms for 30s, stop as failed
+  - fail>1% for 20s, stop as failed
+  - avg-rt>800ms for 30s, stop as failed
+  module: passfail
+scenarios:
+  basic:
+    properties:
+      BASE_URL: http://127.0.0.1:8000
+      loops: 1
+      ramp: 30
+      users: 50
+    script: tests/performance/basic_test.jmx
+

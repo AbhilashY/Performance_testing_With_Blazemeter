@@ -1,0 +1,75 @@
+---
+execution:
+- concurrency: 20
+  executor: jmeter
+  files:
+  - users.csv
+  hold-for: 5m
+  locations:
+    us-central1-a: 1
+  ramp-up: 3m
+  scenario: basic
+local-bzt-version: 1.16.45
+modules:
+  cloud:
+    default-location: us-central1-a
+  consolidator:
+    percentiles:
+    - 0.0
+    - 50.0
+    - 90.0
+    - 95.0
+    - 99.0
+    - 99.9
+    - 100.0
+  jmeter:
+    plugins:
+    - jpgc-casutg
+    - jpgc-dummy
+    - jpgc-ffw
+    - jpgc-fifo
+    - jpgc-functions
+    - jpgc-json
+    - jpgc-perfmon
+    - jpgc-prmctl
+    - jpgc-tst
+    properties:
+      jmeter.save.saveservice.autoflush: 'true'
+      jmeter.save.saveservice.connect_time: 'true'
+      jmeterengine.force.system.exit: 'true'
+      summariser.name: ''
+reporting:
+- module: final-stats
+- module: console
+- criteria:
+  - p95>1200ms for 1m, stop as failed
+  - fail>1% for 1m, stop as failed
+  - avg-rt>800ms for 1m, stop as failed
+  module: passfail
+scenarios:
+  basic:
+    properties:
+      BASE_URL: https://plain-pandas-wonder.loca.lt
+      loops: 1
+      ramp: 60
+      users: 200
+    script: basic_test.jmx
+services:
+- local:
+  - metrics:
+    - cpu
+    - mem
+    - bytes-sent
+    - bytes-recv
+    - disk-read
+    - disk-write
+    - disk-space
+    - engine-loop
+    - conn-all
+  module: monitoring
+settings:
+  default-executor: jmeter
+  env:
+    OBJC_DISABLE_INITIALIZE_FORK_SAFETY: 'YES'
+    TAURUS_ARTIFACTS_DIR: C:\Users\abhil\OneDrive\Desktop\Das\Blaze_Meter\blazemeter-jmeter-starter\2025-09-14_16-36-39.468083
+

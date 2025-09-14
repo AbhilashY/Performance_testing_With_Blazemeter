@@ -1,0 +1,54 @@
+name: Performance Test (Taurus + JMeter)
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+jobs:
+  perf-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python & Java & Taurus (bzt)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-pip default-jre-headless curl
+          python3 -m pip install --user bzt
+
+      - name: (Optional) Configure BlazeMeter token
+        if: ${{ secrets.BZM_TOKEN != '' }}
+        run: |
+          mkdir -p ~/.bzt-rc.d
+          cat > ~/.bzt-rc <<'EOF'
+          modules:
+            blazemeter:
+              token: ${BZM_TOKEN}
+          EOF
+        env:
+          BZM_TOKEN: ${{ secrets.BZM_TOKEN }}
+
+      - name: Launch sample API
+        run: |
+          python3 -m pip install -r app/requirements.txt
+          python3 app/app.py &
+          for i in $(seq 1 30); do
+            curl -sf http://127.0.0.1:8000/health && break
+            sleep 1
+          done
+
+      - name: Run Taurus locally with pass/fail
+        run: |
+          ~/.local/bin/bzt tests/performance/taurus-local.yml -o scenarios.basic.properties.BASE_URL=http://127.0.0.1:8000
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      - name: Upload Taurus artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bzt-artifacts
+          path: ./artifacts/**

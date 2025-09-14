@@ -1,0 +1,34 @@
+# Cloud Taurus run on BlazeMeter
+# Prereq: Put your token into ~/.bzt-rc as:
+modules:
+  blazemeter:
+    token: 5430d79103c6c8d48048a77d:913babbe762cae71ccbcbe3c3932603cb9f3470f3b88b5f4c71ac3e0429f86e78c7bf876
+# Then run:
+#   bzt tests/performance/taurus-cloud.yml
+provisioning: cloud
+
+execution:
+  - executor: jmeter
+    scenario: basic
+    concurrency: 20       # instead of cloud: 500
+    ramp-up: 3m            # instead of cloud: 3m
+    hold-for: 5m           # instead of cloud: 5m
+
+scenarios:
+  basic:
+    script: tests/performance/basic_test.jmx
+    properties:
+      BASE_URL: https://plain-pandas-wonder.loca.lt
+      users: 200
+      ramp: 60
+      loops: 1
+
+reporting:
+  - module: blazemeter
+    report-name: "Starter JMeter CI Run"
+    project: "Learning"
+  - module: passfail
+    criteria:
+      - p95>1200ms for 1m, stop as failed
+      - fail>1% for 1m, stop as failed
+      - avg-rt>800ms for 1m, stop as failed

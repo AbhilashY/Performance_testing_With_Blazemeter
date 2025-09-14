@@ -1,0 +1,43 @@
+{
+ "modules": {
+  "blazemeter": {
+   "token": "********"
+  }
+ },
+ "provisioning": "cloud",
+ "execution": [
+  {
+   "executor": "jmeter",
+   "scenario": "basic",
+   "concurrency": 500,
+   "ramp-up": "3m",
+   "hold-for": "5m"
+  }
+ ],
+ "scenarios": {
+  "basic": {
+   "script": "tests/performance/basic_test.jmx",
+   "properties": {
+    "BASE_URL": "https://plain-pandas-wonder.loca.lt",
+    "users": 200,
+    "ramp": 60,
+    "loops": 1
+   }
+  }
+ },
+ "reporting": [
+  {
+   "module": "blazemeter",
+   "report-name": "Starter JMeter CI Run",
+   "project": "Learning"
+  },
+  {
+   "module": "passfail",
+   "criteria": [
+    "p95>1200ms for 30s, stop as failed",
+    "fail>1% for 20s, stop as failed",
+    "avg-rt>800ms for 30s, stop as failed"
+   ]
+  }
+ ]
+}
